@@ -1,4 +1,4 @@
-# 📄 Medical Report RAG Assistant
+# 📄 Medical Report RAG Assistant!
 
 A Streamlit application that allows users to upload medical PDFs and ask questions about them using a Retrieval-Augmented Generation (RAG) pipeline.  
 The system extracts text, cleans it, chunks it, embeds it using Sentence Transformers, and retrieves relevant segments using FAISS.  
