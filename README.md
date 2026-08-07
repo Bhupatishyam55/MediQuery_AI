@@ -6,7 +6,7 @@ Google Gemini (2.5 Flash) is used for answering queries.
 
 ---
 
-## 🚀 Features
+## 🚀 Features:
 - PDF text extraction (PyPDF2)
 - NLTK text cleaning and stopword removal
 - Semantic chunking using LangChain splitters
